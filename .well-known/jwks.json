@@ -1,0 +1,12 @@
+{
+  "keys": [
+    {
+      "kty": "RSA",
+      "use": "sig",
+      "alg": "RS256",
+      "kid": "bbp-oidc-1",
+      "n": "2TTaWCgNkxIv3OPDtyywdlabEDeoJH6yYubY2n3ttg0uyE_d9leWYW24qFnOpYhUlQMood6eA-CZdC_YPnyHli00XBWSAIaZeVt9ljqvNa55MISHHqMexfFkeqdldwmM1jbddwKZiW4vuFChsHDH8uZbdgjrsFRSxqoeHbbld9t5UdVlKYy4LWV7WGRGfhKlH4GzEtvvUXoBg-U_67Q0_jQDioB2hMUKF40HooJIRY9eMks2yryI5VqcBKiBA-Wuoqnd-DOpTD4Okl7bklLDMgJXUperpFhEepK4k7AJtZK0J51e3GWfQNziYwDOykjpvDVB-60uWP6QrZaXKAuK0Q",
+      "e": "AQAB"
+    }
+  ]
+}
