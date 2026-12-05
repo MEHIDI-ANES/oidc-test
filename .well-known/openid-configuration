@@ -1,0 +1,33 @@
+{
+  "issuer": "https://mehidi-anes.github.io/oidc-test",
+  "jwks_uri": "https://mehidi-anes.github.io/oidc-test/.well-known/jwks.json",
+  "response_types_supported": [
+    "id_token"
+  ],
+  "subject_types_supported": [
+    "public"
+  ],
+  "id_token_signing_alg_values_supported": [
+    "RS256"
+  ],
+  "scopes_supported": [
+    "openid"
+  ],
+  "claims_supported": [
+    "iss",
+    "sub",
+    "aud",
+    "exp",
+    "iat",
+    "nbf",
+    "jti",
+    "repository",
+    "repository_owner",
+    "ref",
+    "environment",
+    "job_workflow_ref",
+    "workflow",
+    "actor",
+    "run_id"
+  ]
+}
